@@ -1,6 +1,13 @@
 <?php 
 session_start();
+
 require "functions/authentification.php";
+
+if (is_connected()) {
+    header("Location: profile.php");
+    exit;
+}
+
 $title = "Login";
 $nav = "login";
 $erreur = null;
