@@ -1,11 +1,15 @@
 <?php 
+session_start();
 $title = "Login";
 $nav = "login";
 $erreur = null;
 
 if (isset($_POST["prenom"])) {
-    if ($_POST["prenom"] === "Adil" && $_POST["password"] === "adil123") {
-
+    if ($_POST["prenom"] === "Adil" && $_POST["password"] === "cfitech") {
+        $_SESSION["connected"] = true;
+        $_SESSION["prenom"] = $_POST["prenom"];
+        header("Location: profile.php");
+        exit;
     } else {
         $erreur = "Prénom ou mot de passe incorrect";
     }
