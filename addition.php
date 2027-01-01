@@ -15,6 +15,19 @@ $nb1 = "";
 $nb2 = "";
 $resultat = "";
 
+$_SESSION["sauvegarde"][] = [
+    "sauvegarde" => "Addition",
+    "nb1" => $nb1,
+    "nb2" => $nb2,
+    "resultat" => $resultat
+];
+
+if (isset($_SESSION["compteur"])) {
+    $_SESSION["compteur"]++;
+} else {
+    $_SESSION["compteur"] = 1;
+}
+
 if (isset($_POST["nb1"])) {
     if (is_numeric($_POST["nb1"]) && is_numeric($_POST["nb2"])) {
         $nb1 = $_POST["nb1"];
