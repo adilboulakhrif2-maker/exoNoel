@@ -9,6 +9,7 @@
 <body>
     <header>
         <p>MathPlay</p>
+        <?php require "includes/menu.php"; ?>
     </header>
 
     <main>

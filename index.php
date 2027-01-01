@@ -1,5 +1,6 @@
 <?php
 $title = "Home";
+$nav ="index";
 require "includes/header.php";
 ?>
 
