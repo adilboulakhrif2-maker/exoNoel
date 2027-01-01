@@ -1,4 +1,6 @@
 <?php
+session_start();
+require "functions/authentification.php";
 $title = "Home";
 $nav ="index";
 require "includes/header.php";
