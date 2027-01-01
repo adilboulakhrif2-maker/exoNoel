@@ -1,12 +1,22 @@
 <?php 
 $title = "Login";
 $nav = "login";
+$erreur = null;
+
+if (isset($_POST["prenom"])) {
+    if ($_POST["prenom"] === "Adil" && $_POST["password"] === "adil123") {
+
+    } else {
+        $erreur = "Prénom ou mot de passe incorrect";
+    }
+}
+
 require "includes/header.php";
 ?>
 
 <h1>Login</h1>
 
-<form action="login.php" method="post">
+<form action="login.php" method="POST">
     <label for="prenom">Prénom</label>
     <input type="text" id="prenom" name="prenom">
 
