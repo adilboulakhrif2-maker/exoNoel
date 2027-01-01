@@ -13,7 +13,7 @@ $nav = "soustraction";
 $erreur = null;
 $nb1 = "";
 $nb2 = "";
-$resultat = "soustraction($nb1, $nb2)";
+$resultat = "";
 
 $_SESSION["sauvegarde"][] = [
     "sauvegarde" => "Soustraction",
@@ -32,7 +32,7 @@ if (isset($_POST["nb1"])) {
     if (is_numeric($_POST["nb1"]) && is_numeric($_POST["nb2"])) {
         $nb1 = $_POST["nb1"];
         $nb2 = $_POST["nb2"];
-        $resultat = addition($nb1, $nb2);
+        $resultat = soustraction($nb1, $nb2);
     } else {
         $erreur = "Vous devez introduire 2 nombres";
     }
