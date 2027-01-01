@@ -1,4 +1,6 @@
 <?php
-    echo "Bonjour";
-    
+    $title = "Home";
+    require "includes/header.php";
 ?>
+
+<h1>Bienvenue sur mon site</h1>
