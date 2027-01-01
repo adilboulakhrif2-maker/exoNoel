@@ -16,6 +16,12 @@ require "includes/header.php";
 
 <h1>Login</h1>
 
+<?php 
+    if ($erreur): ?>
+    <p><?php echo $erreur; ?> </p>
+    <?php endif; 
+?>
+
 <form action="login.php" method="POST">
     <label for="prenom">Prénom</label>
     <input type="text" id="prenom" name="prenom">
