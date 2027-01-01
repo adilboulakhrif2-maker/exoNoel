@@ -1,5 +1,6 @@
 <?php 
 session_start();
+require "functions/authentification.php";
 $title = "Login";
 $nav = "login";
 $erreur = null;
